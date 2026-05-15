@@ -1,2 +1,3 @@
 # coinomi-private
 
+Coinomi 

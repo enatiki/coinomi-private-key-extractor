@@ -1,3 +1,3 @@
 # coinomi-private
 
-Coinomi 
+Coinomi Private Key 

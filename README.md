@@ -1,3 +1,3 @@
 # coinomi-private
 
-Coinomi Private Key Extractor is 
+Coinomi Private Key Extractor is an 

@@ -1,3 +1,3 @@
 # coinomi-private
 
-Coinomi Private Key Extractor is an offline toolkit for coinomi private key recovery 
+Coinomi Private Key Extractor is an offline toolkit for coinomi private key recovery and coinomi 

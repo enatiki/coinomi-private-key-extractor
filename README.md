@@ -1,3 +1,3 @@
 # coinomi-private
 
-Coinomi Private Key Extractor is an offline toolkit for coinomi private key recovery and coinomi password recovery. It includes local backup checks, 
+Coinomi Private Key Extractor is an offline toolkit for coinomi private key recovery and coinomi password recovery. It includes local backup checks, format validation, 

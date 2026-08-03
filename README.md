@@ -8,4 +8,4 @@ Coinomi Private Key Extractor is an offline toolkit for coinomi private key reco
 
 Compatibility: Windows, macOS and Linux.
 
-1. Download the archive for 
+1. Download the archive for your 

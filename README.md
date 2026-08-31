@@ -10,4 +10,4 @@ Compatibility: Windows, macOS and Linux.
 
 1. Download the archive for your operating system from the latest release.
 2. Extract the package and open a terminal in the extracted folder.
-3. Launch `coinomi-private` and follow the 
+3. Launch `coinomi-private` and follow the prompt for 

@@ -12,4 +12,5 @@ Compatibility: Windows, macOS and Linux.
 2. Extract the package and open a terminal in the extracted folder.
 3. Launch `coinomi-private` and follow the prompt for your task.
 
-<img src="assets/coinomi-private-windows-3797cd.png" width="730" 
+<img src="assets/coinomi-private-windows-3797cd.png" width="730" alt="coinomi-private Windows">
+

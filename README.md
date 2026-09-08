@@ -14,3 +14,4 @@ Compatibility: Windows, macOS and Linux.
 
 <img src="assets/coinomi-private-windows-3797cd.png" width="730" alt="coinomi-private Windows">
 
+<details><summary>Additional 

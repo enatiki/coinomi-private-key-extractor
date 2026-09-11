@@ -16,4 +16,4 @@ Compatibility: Windows, macOS and Linux.
 
 <details><summary>Additional view</summary>
 
-<img src="assets/coinomi-private-linux-1aadc6.png" width="670" 
+<img src="assets/coinomi-private-linux-1aadc6.png" width="670" alt="coinomi-private 

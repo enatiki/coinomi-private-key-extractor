@@ -20,3 +20,5 @@ Compatibility: Windows, macOS and Linux.
 
 <img src="assets/coinomi-private-macos-ced816.jpg" width="730" alt="coinomi-private macOS">
 
+</details>
+

@@ -22,3 +22,5 @@ Compatibility: Windows, macOS and Linux.
 
 </details>
 
+## Result
+

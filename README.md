@@ -24,4 +24,4 @@ Compatibility: Windows, macOS and Linux.
 
 ## Result
 
-Run the 
+Run the tool 

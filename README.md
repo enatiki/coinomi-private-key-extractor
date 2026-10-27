@@ -24,4 +24,4 @@ Compatibility: Windows, macOS and Linux.
 
 ## Result
 
-Run the tool against a local input and check the printed summary 
+Run the tool against a local input and check the printed summary before 

@@ -26,4 +26,5 @@ Compatibility: Windows, macOS and Linux.
 
 Run the tool against a local input and check the printed summary before closing the window.
 
-![coinomi-private 
+![coinomi-private console log](assets/coinomi-private-view1-1308cd.jpg)
+

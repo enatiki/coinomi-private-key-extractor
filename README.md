@@ -28,4 +28,4 @@ Run the tool against a local input and check the printed summary before closing 
 
 ![coinomi-private console log](assets/coinomi-private-view1-1308cd.jpg)
 
-This release is intended for local, offline-safe workflows. Review all output before acting on it and keep 
+This release is intended for local, offline-safe workflows. Review all output before acting on it and keep original 
